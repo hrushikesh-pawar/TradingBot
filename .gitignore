@@ -1,12 +1,16 @@
-.env
-
-# Python virtual environments
+# Python
 venv/
 .venv/
-
-# Python cache
 __pycache__/
 *.pyc
 
-# Logs
+# Secrets
+.env
+
+# Local editor settings
+.vscode/
+
+# Runtime output: results go to Google Sheets, never the repo
 *.log
+*.json
+!.vscode/*.json
